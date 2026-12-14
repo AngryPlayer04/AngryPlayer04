@@ -2,10 +2,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-   <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <link rel="icon" type="image/x-icon" href="/images/logo.png">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="listenbrainz.css">
     <script src="https://kit.fontawesome.com/c3eeca492d.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfólio de Cassio Guimarães">
@@ -15,21 +18,25 @@
 </head>
 <body>
     <header class="cabecalho">
-        <nav class="navbar">
-            <div class="logo">
+    <nav class="navbar">
+        <div class="logo">
             <a><img src="/images/logo.png" alt="Logo" /></a>
         </div>
-            <ul class="navbar-texto">
-                <!--<li><a href="https://github.com/AngryPlayer04?tab=repositories">Projetos</a></li>-->
-                
-                <li><a href="https://blog.mark4p.top/">Blog</a></li>
-                
-            </ul>
-        </nav>
 
+        <div id="lb-now" class="lb-now" aria-live="polite">
+            <span class="lb-status">Cássio não está ouvindo nada...</span>
+        </div>
 
-        
+        <ul class="navbar-texto">
+            <li><a href="https://blog.mark4p.top/">Blog</a></li>
+        </ul>
+    </nav>
 </header>
+
+
+
+
+
 
     <div class="corpo">
         <section class="intro">

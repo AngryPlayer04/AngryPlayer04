@@ -1,0 +1,67 @@
+
+.lb-now {
+    display: flex;
+    align-items: center ;
+    gap: 10px;
+    width: 220px;
+    max-width: 100%;
+    height: 60px;               
+    padding: 0 14px;
+    box-sizing: border-box;
+    background: none;   
+    border: none;            
+    border-radius: 20px;
+    color: #ffffff;
+    font-family: Quantico, system-ui, sans-serif;
+    text-decoration: solid;
+    overflow: hidden;
+    text-align: center;
+}
+
+.lb-cover {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;         
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #aa38ec;
+}
+
+.lb-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;              
+    min-width: 0;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.lb-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: #ea00ff;            
+}
+
+.lb-track,
+.lb-artist {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.lb-track  { font-size: 15px; font-weight: 600; }
+.lb-artist { font-size: 13px; opacity: .8; }
+
+.lb-status { font-size: 13px; opacity: .7; }
+.lb-now[hidden] { display: none; }
+
+
+
+@media (max-width: 800px) {
+    .lb-now { width: 260px; }
+}
+@media (max-width: 560px) {
+    .lb-now { display: none; }
+}
